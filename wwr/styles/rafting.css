@@ -82,3 +82,104 @@ h1 {
     margin: 8px;
     border-radius: 8px;
 }
+
+header {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
+    gap: 16px;
+    background-color: var(--accent2-color);
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+header img {
+    width: 150px;
+    height: auto;
+    display: block;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 24px;
+}
+
+header nav a {
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+header nav a:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.history {
+    padding: 16px;
+    background-color: var(--accent2-color);
+    border-left: 6px solid var(--secondary-color);
+    border-radius: 8px;
+}
+
+.history h2 {
+    margin-bottom: 8px;
+}
+
+.history p {
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.adventures {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.adventures h2 {
+    grid-column: 1 / -1;
+}
+
+.adventures figure {
+    margin: 0;
+    text-align: center;
+}
+
+.adventures img {
+    display: block;
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.adventures figcaption {
+    margin-top: 6px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px auto 0;
+    padding: 8px 16px;
+    background-color: var(--accent2-color);
+    border-top: 3px solid var(--secondary-color);
+}
+
+.socialmedia {
+    display: flex;
+    gap: 12px;
+}
+
+.socialmedia img {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
