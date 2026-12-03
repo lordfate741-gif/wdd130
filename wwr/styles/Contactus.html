@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | WILD RIVER ADVENTURES.</title>
+    <meta name="description"
+      content="Contact Wild River Adventures. Find our address, phone number, and email, meet our guides, or send us a question about trips and reservations.">
+
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="imagesy/z-boat.png" alt="My Company Name logo" width="150">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+
+        <section class="contact-info">
+            <h2>Get in Touch</h2>
+            <address>
+                <p>YOUR COMPANY NAME Whitewater Rafting<br>
+                    123 River Road<br>
+                    Your Town, ST 12345</p>
+                <p>Phone: <a href="tel:+15555551234">(555) 555-1234</a><br>
+                    Toll-free: <a href="tel:+18005551234">(800) 555-1234</a></p>
+                <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+            </address>
+
+            <!-- Replace the src with the embed link from Google Maps (Share > Embed a map).
+                 Do NOT keep the style="border:0" that Google adds. -->
+            <iframe class="map" src="PASTE_GOOGLE_MAPS_EMBED_URL_HERE"
+              title="Map showing the location of YOUR COMPANY NAME Whitewater Rafting"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </section>
+
+        <section class="staff-section">
+            <h2>Meet Our Team</h2>
+            <div class="staff">
+                <figure>
+                    <img src="images/staff1.jpg"
+                      alt="Portrait of Alex Rivera smiling in a life jacket" width="300"
+                      height="300" loading="lazy">
+                    <figcaption>Alex Rivera<br>Owner and Head Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/staff2.jpg" alt="Portrait of Jordan Lee standing beside a raft"
+                      width="300" height="300" loading="lazy">
+                    <figcaption>Jordan Lee<br>Reservations Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/staff3.jpg" alt="Portrait of Sam Patel holding a paddle"
+                      width="300" height="300" loading="lazy">
+                    <figcaption>Sam Patel<br>Safety Coordinator</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <h2>Send Us a Message</h2>
+            <form class="contact-form" action="#" method="post">
+                <div class="field">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Your email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <fieldset>
+                    <legend>Purpose of your message</legend>
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-general" name="purpose" value="general"
+                          checked>
+                        <label for="purpose-general">General Inquiry</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-reservation" name="purpose"
+                          value="reservation">
+                        <label for="purpose-reservation">Reservation Question</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="purpose-website" name="purpose" value="website">
+                        <label for="purpose-website">Website Suggestion</label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <div class="radio-option">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Wild River Adventures | Lihle Ndaba</p>
+        <nav class="socialmedia">
+            <a href="https://www.facebook.com"><img src="imagesy/facebook.svg" alt="Facebook"
+                  width="32"></a>
+            <a href="https://www.instagram.com"><img src="imagesy/instagram.svg" alt="Instagram"
+                  width="32"></a>
+            <a href="https://www.youtube.com"><img src="imagesy/youtube.svg" alt="YouTube"
+                  width="32"></a>
+        </nav>
+    </footer>
+</body>
+
+</html>
