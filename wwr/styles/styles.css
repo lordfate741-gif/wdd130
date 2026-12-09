@@ -1,0 +1,189 @@
+:root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --ink: #1f2933;
+    --muted: #52606d;
+    --brand: #2f4b7c;
+    --brand-dark: #1d2f52;
+    --accent: #f2a541;
+    --radius: 14px;
+    --shadow: 0 4px 16px rgb(0 0 0 / 0.08);
+    --heading-font: Georgia, "Times New Roman", serif;
+    --body-font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    line-height: 1.7;
+    color: var(--ink);
+    background-color: var(--bg);
+}
+
+/* ===== Navigation ===== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--brand-dark);
+    border-bottom: 4px solid var(--accent);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    transition: background-color 0.2s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: var(--brand);
+    outline: 2px solid var(--accent);
+}
+
+/* ===== Page layout: main + aside side by side ===== */
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+header,
+footer {
+    grid-column: 1 / -1;
+}
+
+main,
+aside {
+    background-color: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    margin: 0 1rem;
+}
+
+main {
+    max-width: 840px;
+}
+
+/* ===== Headings & text ===== */
+h1,
+h2 {
+    font-family: var(--heading-font);
+    color: var(--brand-dark);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--accent);
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    padding: 0;
+    color: var(--muted);
+}
+
+/* ===== Images ===== */
+main img {
+    float: left;
+    width: 150px;
+    height: auto;
+    margin: 0.25rem 1.25rem 1rem 0;
+    border-radius: var(--radius);
+    border: 3px solid var(--accent);
+    box-shadow: var(--shadow);
+}
+
+aside {
+    text-align: center;
+    border-top: 5px solid var(--brand);
+}
+
+aside img {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    margin: 0 auto 1rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+aside p {
+    text-align: left;
+}
+
+/* ===== Footer ===== */
+footer {
+    padding: 1.25rem 1rem;
+    background-color: var(--brand-dark);
+    color: #fff;
+    text-align: center;
+}
+
+footer p {
+    color: #fff;
+}
+
+/* ===== Class selectors ===== */
+.box {
+    margin: 1rem;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / 10%);
+    border-radius: var(--radius);
+    background-color: #ddd;
+    color: #000;
+}
+
+/* ===== Wider screens ===== */
+@media (min-width: 800px) {
+    body {
+        grid-template-columns: 1fr minmax(0, 640px) minmax(0, 320px) 1fr;
+        column-gap: 1.5rem;
+    }
+
+    header,
+    footer {
+        grid-column: 1 / -1;
+    }
+
+    main,
+    aside {
+        margin: 0;
+    }
+
+    main {
+        grid-column: 2;
+    }
+
+    aside {
+        grid-column: 3;
+        align-self: start;
+    }
+}
